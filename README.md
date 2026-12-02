@@ -57,7 +57,7 @@ const gabriel = {
 ## `> connect --uplink`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gabriel-maccari-55b92331b/">
+  <a href="https://www.linkedin.com/in/gabrielmaccari/">
     <img src="https://img.shields.io/badge/LinkedIn-ESTABLISH%20CONNECTION-00F0FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" alt="LinkedIn" />
   </a>
   <a href="https://github.com/gabrielmaccari">
